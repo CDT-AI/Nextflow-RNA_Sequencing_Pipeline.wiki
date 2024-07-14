@@ -1,8 +1,12 @@
-Welcome to the Nextflow-RNA_Sequencing_Pipeline wiki!
+# Welcome to the Nextflow-RNA_Sequencing_Pipeline wiki!
 
-RNA-seq Analysis using nf-core/rnaseq
+## RNA-seq Analysis using nf-core/rnaseq
 
-This wiki contains documentation and information about the RNA-seq analysis pipeline using the nf-core/rnaseq workflow. The pipeline is designed to be run using Nextflow and Docker/Singularity, ensuring reproducibility and ease of use.
+Welcome to the RNA-seq Analysis using nf-core/rnaseq Wiki. This wiki provides comprehensive documentation and guidance for setting up and executing RNA-seq analysis using the nf-core/rnaseq pipeline. The pipeline is designed to be run using Nextflow and Docker/Singularity, ensuring reproducibility and ease of use.
+
+## Table of Contents
+
+
 
 
 
