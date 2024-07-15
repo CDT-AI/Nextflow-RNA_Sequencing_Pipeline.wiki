@@ -6,7 +6,10 @@ Welcome to the RNA-seq Analysis using nf-core/rnaseq Wiki. This wiki provides co
 
 ## Table of Contents
 
-
+1. [Home]()
+2. [Data](https://github.com/CDT-AI/Nextflow-RNA_Sequencing_Pipeline/wiki/Data)
+3. [Methods]
+4. [Results]
 
 
 
